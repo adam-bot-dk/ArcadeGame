@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://bq7t7gm3j1oab"]
+
+[ext_resource type="Script" uid="uid://bs6dt8v7w7qxs" path="res://scenes/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scenes/stack_block.gd" id="2_stack_block"]
+
+[node name="Main" type="Node2D" unique_id=1857523048]
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="." unique_id=392393674]
+mouse_filter = 2
+offset_right = 390.0
+offset_bottom = 844.0
+color = Color(0.08, 0.08, 0.15, 1)
+
+[node name="MovingLayer" type="Node2D" parent="."]
+
+[node name="CurrentBlock" type="Node2D" parent="MovingLayer" unique_id=445047943]
+script = ExtResource("2_stack_block")
+
+[node name="StackContainer" type="Node2D" parent="." unique_id=1086495673]
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="UIRoot" type="Control" parent="UI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ScoreBoard" type="Label" parent="UI/UIRoot" unique_id=1983386312]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 8.0
+offset_top = 12.0
+offset_right = -8.0
+offset_bottom = 52.0
+grow_horizontal = 2
+mouse_filter = 2
+text = "SCORE: 0"
+horizontal_alignment = 1
+
+[node name="StartScreen" type="ColorRect" parent="UI/UIRoot" unique_id=1336129359]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.85)
+
+[node name="TitleText" type="Label" parent="UI/UIRoot/StartScreen" unique_id=1622104500]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -175.0
+offset_top = -320.0
+offset_right = 175.0
+offset_bottom = -220.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "STACKER"
+horizontal_alignment = 1
+
+[node name="InstructionsLabel" type="Label" parent="UI/UIRoot/StartScreen" unique_id=1483944200]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -175.0
+offset_top = -180.0
+offset_right = 175.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Tap the START button to begin!
+
+Then tap/click when the block
+is over the stack below."
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="UI/UIRoot/StartScreen" unique_id=135695631]
+custom_minimum_size = Vector2(280, 72)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -140.0
+offset_top = -36.0
+offset_right = 140.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "START GAME"
+
+[node name="GameEndScreen" type="ColorRect" parent="UI/UIRoot" unique_id=1319124904]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8)
+
+[node name="GameOverText" type="Label" parent="UI/UIRoot/GameEndScreen" unique_id=749178192]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -175.0
+offset_top = -140.0
+offset_right = 175.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="FinalScoreText" type="Label" parent="UI/UIRoot/GameEndScreen" unique_id=1545920433]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -30.0
+offset_right = 120.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Score: 0"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="UI/UIRoot/GameEndScreen" unique_id=918770605]
+custom_minimum_size = Vector2(280, 72)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -140.0
+offset_top = 60.0
+offset_right = 140.0
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "RESTART"

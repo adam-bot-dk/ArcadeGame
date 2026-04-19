@@ -1,0 +1,44 @@
+# Godot engine directories
+.godot/
+**/.godot/
+
+# Godot editor autosaves
+*.import/
+
+# Generated binaries
+*.exe
+*.app
+*.bin
+*.so
+*.dll
+*.dylib
+
+# Xcode
+*.pbxproj
+*.pbxuser
+*.xcworkspace
+**/Generated/xcode/**
+
+# Android
+*.apk
+*.aab
+*.aar
+**/android/build/**
+**/android/local.properties
+
+# Windows
+*.csproj
+*.sln
+*.user
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
